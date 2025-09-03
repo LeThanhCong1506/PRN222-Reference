@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\PantherManagement_LeThanhCong.props" />
+</Project>

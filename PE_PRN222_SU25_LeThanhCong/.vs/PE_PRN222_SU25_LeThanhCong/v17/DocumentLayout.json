@@ -1,0 +1,553 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\entities\\pantheraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\pantheraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\entities\\pantherprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\pantherprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\hubs\\pantherhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\hubs\\pantherhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\services\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|solutionrelative:services\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\services\\iprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|solutionrelative:services\\iprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\services\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|solutionrelative:services\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\services\\paging\\paintingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|solutionrelative:services\\paging\\paintingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7EEAB-0133-47EB-A765-47E5BBC5BF9A}|Services\\Services.csproj|solutionrelative:services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\profilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\profilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\iprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\iprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\su25pantherdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\su25pantherdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\pages\\panther\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\pages\\panther\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\panthermanagement_lethanhcong\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{396D98E3-A036-4086-B1B2-D1B5D16644E4}|PantherManagement_LeThanhCong\\PantherManagement_LeThanhCong.csproj|solutionrelative:panthermanagement_lethanhcong\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|d:\\hoc_tap\\hk7\\prn222\\pe_prn222_su25_lethanhcong\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E5274CFA-431E-41E7-BB52-363CB4171910}|Repository\\Repository.csproj|solutionrelative:repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 354,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:44:41.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvzMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:44:41.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:44:41.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Index.cshtml",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T05:23:36.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T05:53:46.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PantherAccount.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Entities\\PantherAccount.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\PantherAccount.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Entities\\PantherAccount.cs",
+              "RelativeToolTip": "Repository\\Entities\\PantherAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T07:13:11.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T06:44:41.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:01:52.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Index.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T06:44:41.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PantherProfile.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Entities\\PantherProfile.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\PantherProfile.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Entities\\PantherProfile.cs",
+              "RelativeToolTip": "Repository\\Entities\\PantherProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:58:41.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAD4vzQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T06:44:41.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Delete.cshtml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:44:41.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Program.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Program.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Program.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:16:13.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PantherHub.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Hubs\\PantherHub.cs",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Hubs\\PantherHub.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Hubs\\PantherHub.cs",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Hubs\\PantherHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T06:52:27.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProfileService.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\ProfileService.cs",
+              "RelativeDocumentMoniker": "Services\\ProfileService.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\ProfileService.cs",
+              "RelativeToolTip": "Services\\ProfileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T08:54:49.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\AccountRepository.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\AccountRepository.cs",
+              "RelativeToolTip": "Repository\\AccountRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T05:05:05.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T06:44:41.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IProfileService.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\IProfileService.cs",
+              "RelativeDocumentMoniker": "Services\\IProfileService.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\IProfileService.cs",
+              "RelativeToolTip": "Services\\IProfileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T08:45:25.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaintingResponse.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\Paging\\PaintingResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Paging\\PaintingResponse.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\Paging\\PaintingResponse.cs",
+              "RelativeToolTip": "Services\\Paging\\PaintingResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:05:16.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAccountService.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\IAccountService.cs",
+              "RelativeDocumentMoniker": "Services\\IAccountService.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\IAccountService.cs",
+              "RelativeToolTip": "Services\\IAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T05:16:09.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "Services\\AccountService.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Services\\AccountService.cs",
+              "RelativeToolTip": "Services\\AccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T05:17:15.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProfileRepository.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\ProfileRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ProfileRepository.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\ProfileRepository.cs",
+              "RelativeToolTip": "Repository\\ProfileRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T08:14:04.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IProfileRepository.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\IProfileRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IProfileRepository.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\IProfileRepository.cs",
+              "RelativeToolTip": "Repository\\IProfileRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T07:27:56.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IRepository.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\IRepository.cs",
+              "RelativeToolTip": "Repository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:57:14.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IAccountRepository.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\IAccountRepository.cs",
+              "RelativeToolTip": "Repository\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T05:03:11.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Su25pantherDbContext.cs",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Su25pantherDbContext.cs",
+              "RelativeDocumentMoniker": "Repository\\Su25pantherDbContext.cs",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Su25pantherDbContext.cs",
+              "RelativeToolTip": "Repository\\Su25pantherDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:13:00.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\Pages\\Panther\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T06:44:41.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\appsettings.json",
+              "RelativeDocumentMoniker": "PantherManagement_LeThanhCong\\appsettings.json",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\PantherManagement_LeThanhCong\\appsettings.json",
+              "RelativeToolTip": "PantherManagement_LeThanhCong\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T06:14:40.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Repository.csproj",
+              "DocumentMoniker": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Repository.csproj",
+              "RelativeDocumentMoniker": "Repository\\Repository.csproj",
+              "ToolTip": "D:\\Hoc_Tap\\HK7\\PRN222\\PE_PRN222_SU25_LeThanhCong\\Repository\\Repository.csproj",
+              "RelativeToolTip": "Repository\\Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-01T02:32:14.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 256,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:332826238:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 256,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

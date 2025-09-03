@@ -1,0 +1,55 @@
+﻿@page
+@model PantherManagement_LeThanhCong.Pages.Panther.DetailsModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>PantherProfile</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.PantherProfile.PantherName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.PantherProfile.PantherName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.PantherProfile.Weight)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.PantherProfile.Weight)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.PantherProfile.Characteristics)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.PantherProfile.Characteristics)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.PantherProfile.Warning)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.PantherProfile.Warning)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.PantherProfile.ModifiedDate)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.PantherProfile.ModifiedDate)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.PantherProfile.PantherType)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.PantherProfile.PantherType.PantherTypeName)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.PantherProfile.PantherProfileId">Edit</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>

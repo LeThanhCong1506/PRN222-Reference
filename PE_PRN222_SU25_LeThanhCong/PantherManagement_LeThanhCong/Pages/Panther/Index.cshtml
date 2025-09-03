@@ -1,0 +1,116 @@
+﻿@page
+@model PantherManagement_LeThanhCong.Pages.Panther.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+@if (User.IsInRole("2"))
+{
+    <p>
+        <a asp-page="Create">Create New</a>
+    </p>
+}
+<div>
+    <form method="get">
+        <div class="form-group">
+            <label asp-for="SearchString" class="control-label"></label>
+            <input asp-for="SearchString" class="form-control" type="text"/>
+            <span asp-validation-for="SearchString" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <input type="submit" value="Search" class="btn btn-primary" />
+        </div>
+    </form>
+</div>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.PantherProfile[0].PantherName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PantherProfile[0].Weight)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PantherProfile[0].Characteristics)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PantherProfile[0].Warning)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PantherProfile[0].ModifiedDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PantherProfile[0].PantherType)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.PantherProfile)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.PantherName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Weight)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Characteristics)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Warning)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ModifiedDate)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.PantherType.PantherTypeName)
+                </td>
+                <td>
+                    @if (User.IsInRole("2"))
+                    {
+                        <a asp-page="./Edit" asp-route-id="@item.PantherProfileId">Edit</a>
+                        <a asp-page="./Details" asp-route-id="@item.PantherProfileId">Details</a>
+                        <a asp-page="./Delete" asp-route-id="@item.PantherProfileId">Delete</a>
+                    }
+                    else if (User.IsInRole("3"))
+                    {
+                        <a asp-page="./Details" asp-route-id="@item.PantherProfileId">Details</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<nav>
+    <ul class="pagination">
+        @for (var i = 1; i <= Model.TotalPages; i++)
+        {
+            <li class="page-item @(i == Model.PageIndex ? "active" : "")">
+                <a class="page-link" asp-route-pageIndex="@i" asp-route-pageSize="@(Model.PageSize)">@i</a>
+            </li>
+        }
+    </ul>
+</nav>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <script>
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/pantherHub")
+            .build();
+
+        connection.on("ReceiveUpdate", function () {
+            // Reload the list, e.g.:
+            location.reload();
+        });
+
+        connection.start().catch(function (err) {
+            return console.error(err.toString());
+        });
+    </script>
+}
